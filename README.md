@@ -43,6 +43,9 @@
 | mostrarRanking	| partida.c	| Soma os pontos de cada jogador e ordena o ranking |
 
 ## Arquivos utilizados para armazenamento
+  O codigo faz uso dos arquivos de: jogadores.txt, onde guarda ID e nome; E partidas.txt, que salva os arquivos de ID da partida (qual o número da partida), o ID do usuário que jogou a partida, Modo de jogo escolhido, se venceu ou perdeu (0 para perdeu 1 para ganhou) e a pontuação feita
+  
 ## Regras de negócio implementadas
+  As principais regras do jogo são: Pontuação, você multiplica o modo que você escolheu por 10 e mkultiplica o número de casas que você revelou. Ex: escolho o modo 1 (5x5), multiplico por 10, depois multiplico pelo toal de casas que revelei, que vamos supor ser 5, ficaria 1x10x5= 50 pontos. Se você vencer o modo ganha 100 pontos adicionais. A maxima pontuação de cada modo são 300, 1280 e 2850.
 ## Principais decisões tomadas durante o desenvolvimento
 ## Registro do uso de ferramentas de IA

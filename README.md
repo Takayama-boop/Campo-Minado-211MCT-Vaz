@@ -14,11 +14,17 @@
 ## Módulos do projeto
 | Arquivo | Responsabilidade |
 | main.c | Menu principal e onde chama todas as funções para iniciar o programa |
+
 | Datatypes | Organizar as structs de todas as funções e gerenciar as constantes compartilhadas |
+
 | jogador.h/jogador.c | Gerencia as informações de usuário (cadastras, excluir, buscar, listar, alterar) e grava em arquivo .txt para utilizar novamente após o reinicio do programa |
+
 | partida.h/partida.c | Gerencia as informações sobre o que ocorreu na partida (Numero da partida, listagem, busca, exclusão, calculo de ranking daquela partida) e grava em arquivo .txt |
+
 | tabuleiro.h/tabuleiro.c | Cria a visualização do tabuleiro, usa a pseudoaleatorização para colocar as bombas e declarar quantas há em volta de uma casa revelada, além de revela-las |
+
 | jogo.h/jogo.c | Cria um fluxo de partidas, mostrando jogadas (vitória/derrota) e calculo de pontuação (baseado no modo (1,2,3) vezes 10 multiplicado pelo numero de casas livres de bombas |
+
 | utils.h/utils.c | Gerencia a leitura de dados do usuário, alem de gerenciar as funções de escolha do menu principal |
 
 ## Principais structs utilizadas
@@ -26,21 +32,36 @@
 
 ## Principais funções
 | Função | Aonde é encontrado | | Faz o que no código |
+
 | lerInt |	utils.c	| Lê um número com fgets e valida a entrada; retorna -1 em caso de EOF |
+
 | lerString	| utils.c	| Lê uma linha de texto e remove o \n |
+
 | cadastrarJogador	|jogador.c	| Cadastra um jogador com ID único e nome não vazio |
+
 | buscarJogador	|jogador.c	| Busca por parte do nome, ignorando maiúsculas e minúsculas |
+
 | alterarJogador / excluirJogador	| jogador.c	| Altera o nome ou remove o jogador (e as partidas dele) |
+
 | salvarJogadores / carregarJogadores	| jogador.c	| Gravam e leem jogadores.txt |
+
 | iniciarTabuleiro	| tabuleiro.c	| Define tamanho e número de minas pelo modo e sorteia as minas |
+
 | contarVizinhas	| tabuleiro.c	| Conta as minas nas 8 casas vizinhas |
+
 | revelar |	tabuleiro.c	| Revela uma casa e, se ela tiver 0 minas vizinhas, abre as vizinhas recursivamente; retorna quantas casas abriu |
 | exibirTabuleiro	| tabuleiro.c	| Desenha o tabuleiro, mostrando ou não as minas |
+
 | jogar | 	jogo.c	| Executa uma partida completa e registra o resultado | 
+
 | registrarPartida	| partida.c	| Cria a partida com ID automático e salva em arquivo |
+
 | listarPartidas / buscarPartidasPorJogador / excluirPartida |	partida.c | 	Consulta e exclusão de partidas |
+
 | removerPartidasDoJogador	| partida.c	| Apaga todas as partidas de um jogador excluído |
+
 | mostrarRanking	| partida.c	| Soma os pontos de cada jogador e ordena o ranking |
+
 
 ## Arquivos utilizados para armazenamento
   O codigo faz uso dos arquivos de: jogadores.txt, onde guarda ID e nome; E partidas.txt, que salva os arquivos de ID da partida (qual o número da partida), o ID do usuário que jogou a partida, Modo de jogo escolhido, se venceu ou perdeu (0 para perdeu 1 para ganhou) e a pontuação feita

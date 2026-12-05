@@ -15,6 +15,8 @@ Os arquivos de cabeçalho (headers) devem ter a extensão `.h`, sendo eles: `dat
 
 Os arquivos de programa devem ter a extensão `.c`, sendo eles: `main`, `jogador`, `jogo`, `partida`, `tabuleiro` e `utils`.
 
+São 12 módulos ao todo.
+
 Após isso, basta rodar o programa normalmente.
 
 ## Módulos do projeto

@@ -15,13 +15,13 @@ Os arquivos de cabeçalho (headers) devem ter a extensão `.h`, sendo eles: `dat
 
 Os arquivos de programa devem ter a extensão `.c`, sendo eles: `main`, `jogador`, `jogo`, `partida`, `tabuleiro` e `utils`.
 
-São 12 módulos ao todo.
+São 12 arquivos ao todo (6 `.h` e 6 `.c`).
 
 Após isso, basta rodar o programa normalmente.
 
 ## Módulos do projeto
 | Arquivo | Responsabilidade |
-
+|---------|------------------|
 | main.c | Menu principal, carrega os dados e chama as funções para iniciar o programa |
 | datatypes.h | Organiza as structs de todos os módulos e gerencia as constantes compartilhadas |
 | jogador.h / jogador.c | Gerencia as informações de usuário (cadastrar, excluir, buscar, listar e alterar) e grava em arquivo `.txt` para reutilizar após o reinício do programa |
@@ -31,7 +31,7 @@ Após isso, basta rodar o programa normalmente.
 | utils.h / utils.c | Gerencia a leitura de dados do usuário e os submenus de jogadores e partidas |
 
 ## Principais structs utilizadas
-As structs são definidas em `datatypes.h`
+As structs são definidas em `datatypes.h`.
 
 - **Partida**: guarda o ID da partida, o ID do jogador que a iniciou, o modo de jogo (que define o tamanho do tabuleiro), se o jogador venceu ou perdeu e a pontuação feita.
 - **Jogador**: guarda o ID do jogador (necessário para iniciar uma partida) e o nome do usuário, usado para busca, exclusão, listagem e alteração.
@@ -39,7 +39,7 @@ As structs são definidas em `datatypes.h`
 
 ## Principais funções
 | Função | Onde é encontrada | O que faz no código |
-
+|--------|-------------------|---------------------|
 | lerInt | utils.c | Lê um número com `fgets` e valida a entrada; retorna -1 em caso de EOF |
 | lerString | utils.c | Lê uma linha de texto e remove o `\n` |
 | cadastrarJogador | jogador.c | Cadastra um jogador com ID único e nome não vazio |

@@ -1,0 +1,2 @@
+1; ID de usuário 3; Modo 2;0; Pontos 0
+2; ID de usuário 3; Modo 1;0; Pontos 10

@@ -3,4 +3,5 @@
 
 
 /*Arquivos .txt para exemplos de como funciona o sistema de salvamento de partidas.
-O primeiro número é o numero da partida; o segundo é quem iniciou a partida; o terceiro é o modo que escolheu (1,2,3); o terceiro é se venceu ou não (1 para venceu 0 para perdeu); e a quantidade de pontos*/
+O primeiro número é o numero da partida; o segundo é quem iniciou a partida; o terceiro é o modo que escolheu (1,2,3); 
+o terceiro é se venceu ou não (1 para venceu 0 para perdeu); e a quantidade de pontos*/

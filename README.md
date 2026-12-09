@@ -55,6 +55,7 @@ As structs são definidas em `datatypes.h`.
 | listarPartidas / buscarPartidasPorJogador / excluirPartida | partida.c | Consulta e exclusão de partidas |
 | removerPartidasDoJogador | partida.c | Apaga todas as partidas de um jogador excluído |
 | mostrarRanking | partida.c | Soma os pontos de cada jogador e ordena o ranking |
+| menuPrincipal / menuJogadores / menuPartidas | utils.c | chamam as principais funções do programa (escolha para opções de gerenciamento de arquivos |
 
 ## Arquivos utilizados para armazenamento
 O código faz uso de dois arquivos:

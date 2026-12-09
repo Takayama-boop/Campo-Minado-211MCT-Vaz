@@ -11,9 +11,9 @@
 ## Como compilar e executar
 O ambiente usado foi o OnlineGDB. Para compilar o código, deve-se ir ao campo "Language" e selecionar C. Depois, deve-se pressionar "Ctrl+M" no teclado para adicionar os arquivos.
 
-Os arquivos de cabeçalho (headers) devem ter a extensão `.h`, sendo eles: `datatypes`, `jogador`, `jogo`, `partida`, `tabuleiro` e `utils`.
+Os arquivos de cabeçalho (headers) devem ter a extensão `.h`, sendo eles: `datatypes`, `player`, `jogo`, `partida`, `tabuleiro` e `utils`.
 
-Os arquivos de programa devem ter a extensão `.c`, sendo eles: `main`, `jogador`, `jogo`, `partida`, `tabuleiro` e `utils`.
+Os arquivos de programa devem ter a extensão `.c`, sendo eles: `main`, `player`, `jogo`, `partida`, `tabuleiro` e `utils`.
 
 São 12 arquivos ao todo (6 `.h` e 6 `.c`).
 
@@ -22,13 +22,13 @@ Após isso, basta rodar o programa normalmente.
 ## Módulos do projeto
 | Arquivo | Responsabilidade |
 |---------|------------------|
-| main.c | Menu principal, carrega os dados e chama as funções para iniciar o programa |
+| main.c | Carrega os dados e chama as funções para iniciar o programa |
 | datatypes.h | Organiza as structs de todos os módulos e gerencia as constantes compartilhadas |
 | jogador.h / jogador.c | Gerencia as informações de usuário (cadastrar, excluir, buscar, listar e alterar) e grava em arquivo `.txt` para reutilizar após o reinício do programa |
 | partida.h / partida.c | Gerencia as informações das partidas (número da partida, listagem, busca e exclusão), calcula o ranking dos jogadores e grava em arquivo `.txt` |
 | tabuleiro.h / tabuleiro.c | Cria a visualização do tabuleiro, usa a pseudoaleatorização para colocar as bombas, calcula quantas bombas há em volta de uma casa e revela as casas |
 | jogo.h / jogo.c | Controla o fluxo de uma partida (jogadas, vitória e derrota) e calcula a pontuação: 10 × modo (1, 2 ou 3) por casa segura revelada, mais o bônus de vitória |
-| utils.h / utils.c | Gerencia a leitura de dados do usuário e os submenus de jogadores e partidas |
+| utils.h / utils.c | Gerencia a leitura de dados do usuário e os menus de jogadores e partidas |
 
 ## Principais structs utilizadas
 As structs são definidas em `datatypes.h`.
@@ -85,7 +85,7 @@ A quinta decisão foi como gerir a entrada de dados e definir o fim da leitura d
 A sexta e última decisão foi o funcionamento da modularização. Nela, todas as estruturas foram separadas em módulos, ficando junto de cada um as structs definidas na primeira decisão.
 
 ## Registro do uso de ferramentas de IA
-Foi utilizado o Claude AI para gerar partes do código. Os principais pontos em que foi usado para gerar código foram a modularização, a compreensão de como funcionava o gerenciamento de arquivos (a quarta decisão, onde estava dando erro) e os ajustes nas opções de entrada. Também foi utilizado para compreender conceitos importantes, como o motivo de usar `static` em certas funções e como usar matrizes de forma eficaz para a criação e a revelação do tabuleiro; nessa parte, o resultado foi uma mescla do código do Claude com o que já havia sido feito.
+Foi utilizado como IA principalmente o Claude AI para gerar partes do código. Os principais pontos em que foi usado para gerar código foram a modularização, a compreensão de como funcionava o gerenciamento de arquivos (a quarta decisão, onde estava dando erro) e os ajustes nas opções de entrada. Também foi utilizado para compreender conceitos importantes, como o motivo de usar `static` em certas funções e como usar matrizes de forma eficaz para a criação e a revelação do tabuleiro; nessa parte, o resultado foi uma mescla do código do Claude com o que já havia sido feito.
 
 Também foi utilizado o Gemini, mas em escala menor, apenas para visualizar o código já feito com o Claude e obter explicações sobre como melhorar o desempenho e quais tarefas ainda precisavam ser cumpridas dentro do código, como exclusão e alteração de registros e como fazê-las funcionar.
 
